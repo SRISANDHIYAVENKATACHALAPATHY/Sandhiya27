@@ -30,7 +30,7 @@
         <label>Department:</label>
         <select>
             <option>Information Technology</option>
-            <option>Computer Science</option>
+            <option>IOT</option>
             <option>Electronics</option>
             <option>Mechanical</option>
         </select>
